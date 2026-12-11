@@ -1,0 +1,14 @@
+# Binaries
+envcheck
+envcheck.exe
+
+# Environments
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -6,9 +6,9 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/yourname/envcheck/internal/dotenv"
-	"github.com/yourname/envcheck/internal/report"
-	"github.com/yourname/envcheck/internal/scanner"
+	"github.com/kelly-leon/envcheck/internal/dotenv"
+	"github.com/kelly-leon/envcheck/internal/report"
+	"github.com/kelly-leon/envcheck/internal/scanner"
 )
 
 func main() {
