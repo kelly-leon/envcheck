@@ -30,7 +30,7 @@ We've all been there: you pull the latest code, run the app, and it crashes imme
     envcheck --root ./app --example .env.sample
 
 ## GitHub Action
-    - uses: yourname/envcheck@v1
+    - uses: kelly-leon/envcheck@v1
 
 ## License
 MIT
